@@ -1,0 +1,10 @@
+@import '@/assets/styles/_variables.scss';
+@import '@/assets/styles/_themes.scss';
+
+* { box-sizing: border-box; }
+html,body,#root { height:100%; margin:0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto; background: var(--bg-color); color: var(--text-color); }
+
+.app { min-height:100vh; display:flex; flex-direction:column; }
+.main-container { flex:1; padding:24px; }
+
+.card { background: var(--card-bg); padding:16px; border-radius:8px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }

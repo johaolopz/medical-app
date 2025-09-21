@@ -1,0 +1,5 @@
+[
+  {"id":"p1","firstName":"María","lastName":"González","dob":"1985-07-12","email":"maria.gonzalez@example.com","phone":"+593987654321","notes":"Diabetic"},
+  {"id":"p2","firstName":"Carlos","lastName":"Ruiz","dob":"1979-03-02","email":"carlos.ruiz@example.com","phone":"+593999888777","notes":"Allergy: penicillin"},
+  {"id":"p3","firstName":"Lucía","lastName":"Pérez","dob":"1992-11-21","email":"lucia.perez@example.com","phone":"+593998877665","notes":""}
+]

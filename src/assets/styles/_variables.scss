@@ -1,0 +1,17 @@
+:root {
+  --brand-primary: #007ad9;
+  --brand-accent: #ff8a65;
+  --text-color: #333333;
+  --bg-color: #ffffff;
+  --card-bg: #f8f9fb;
+  --surface: #ffffff;
+}
+
+[data-theme='dark'] {
+  --brand-primary: #66aaff;
+  --brand-accent: #ffab91;
+  --text-color: #f1f1f1;
+  --bg-color: #0f1720;
+  --card-bg: #0b1220;
+  --surface: #091019;
+}
